@@ -231,3 +231,4 @@ const atajos = [
 ];
 
 const shortcutsContainer = document.getElementById('shortcuts-container');
+const searchInput = document.getElementById('search-input');
