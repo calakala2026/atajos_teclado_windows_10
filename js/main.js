@@ -234,3 +234,8 @@ const shortcutsContainer = document.getElementById('shortcuts-container');
 const searchInput = document.getElementById('search-input');
 const platformBtns = document.querySelectorAll('.platform-btn');
 const chipBtns = document.querySelectorAll('.chip');
+let estado = {
+    plataforma: 'windows_10',
+    categoria: 'todas',
+    busqueda: ''
+};
