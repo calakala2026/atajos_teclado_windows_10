@@ -31,6 +31,14 @@ body {
     text-align: center;
 }
 
+.name {
+    text-align: left;
+}
+
+.logo {
+    text-align: right;
+}
+
 @media (min-width: 768px) {
 
 }
