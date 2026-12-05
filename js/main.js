@@ -239,3 +239,7 @@ let estado = {
     categoria: 'todas',
     busqueda: ''
 };
+
+function renderShortcuts(lista) {
+    shortcutsContainer.innerHTML = '';
+}
