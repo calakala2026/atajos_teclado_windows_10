@@ -19,9 +19,36 @@ body {
     justify-content: space-between;
     align-items: center;
 }
+
 .name {
     font-size: 0.875rem;
 }
+
+.search-section {
+    margin-bottom: 1.25rem;
+}
+
+.search-box {
+    width: 100px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    font-size: 0.95rem;
+    border: 1px solid#cbd5e1;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #0f172a;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
 .main-content {
     flex: 1;
     padding: 1rem;
@@ -94,6 +121,12 @@ kbd {
         flex-direction: row;
         justify-content: space-between;
         align-items: center;
+    }
+
+    .search-section {
+        max-width: 550px;
+        margin-left: auto;
+        margin-right: auto;
     }
 }
 
