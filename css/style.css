@@ -152,6 +152,10 @@ body {
     text-align: center;
 }
 
+.back-to-top {
+    color: #eff6ff;
+}
+
 .shortcut-card {
     background-color: #ffffff;
     border-radius: 8px;
