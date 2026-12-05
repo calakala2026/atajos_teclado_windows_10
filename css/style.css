@@ -19,7 +19,9 @@ body {
     justify-content: space-between;
     align-items: center;
 }
-
+.name {
+    font-size: 0.875rem;
+}
 .main-content {
     flex: 1;
     padding: 1rem;
