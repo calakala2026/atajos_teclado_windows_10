@@ -18,11 +18,19 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
 
 .name {
     font-size: 0.875rem;
 }
+
+.logo {
+    font-size: 0.75rem;
+    color: #94a3b8;
+}
+
 
 .main-content {
     flex: 1;
@@ -35,7 +43,7 @@ body {
 }
 
 .search-box {
-    width: 100px;
+    width: 100%;
 }
 
 .search-input {
@@ -77,6 +85,7 @@ body {
 }
 
 .chip {
+    flex-shrink: 0;
     white-space: nowrap;
     padding: 0.5rem 0.9rem;
     font-size: 0.85rem;
