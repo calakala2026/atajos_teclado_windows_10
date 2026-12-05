@@ -116,118 +116,118 @@ const atajos = [
 */
 
 const atajos = [
-  {
-    id: 1,
-    plataforma: "windows_10",
-    categoria: "Sistema y navegación",
-    titulo: "Abrir el Explorador de archivos",
-    teclas: ["Win", "E"]
-  },
-  {
-    id: 2,
-    plataforma: "windows_10",
-    categoria: "Gestión de ventanas",
-    titulo: "Cambiar entre aplicaciones abiertas",
-    teclas: ["Alt", "Tab"]
-  },
-  {
-    id: 3,
-    plataforma: "windows_10",
-    categoria: "Capturas y multimedia",
-    titulo: "Realizar captura de pantalla parcial",
-    teclas: ["Win", "Shift", "S"]
-  },
-  {
-    id: 4,
-    plataforma: "windows_10",
-    categoria: "Sistema y navegación",
-    titulo: "Bloquear el equipo",
-    teclas: ["Win", "L"]
-  },
-  {
-    id: 5,
-    plataforma: "windows_10",
-    categoria: "Sistema y navegación",
-    titulo: "Abrir la aplicación Configuración",
-    teclas: ["Win", "I"]
-  },
-  {
-    id: 6,
-    plataforma: "windows_10",
-    categoria: "Gestión de ventanas",
-    titulo: "Mostrar y ocultar el escritorio",
-    teclas: ["Win", "D"]
-  },
-  {
-    id: 7,
-    plataforma: "windows_10",
-    categoria: "Sistema y navegación",
-    titulo: "Abrir el Administrador de tareas",
-    teclas: ["Ctrl", "Shift", "Esc"]
-  },
-  {
-    id: 8,
-    plataforma: "windows_10",
-    categoria: "Gestión de ventanas",
-    titulo: "Crear una carpeta nueva en el Explorador",
-    teclas: ["Ctrl", "Shift", "N"]
-  },
-  {
-    id: 9,
-    plataforma: "visual_studio",
-    categoria: "Editar / Código",
-    titulo: "Comentar la selección de código",
-    teclas: ["Ctrl", "K", "Ctrl", "C"]
-  },
-  {
-    id: 10,
-    plataforma: "visual_studio",
-    categoria: "Editar / Código",
-    titulo: "Dar formato al documento",
-    teclas: ["Ctrl", "K", "Ctrl", "D"]
-  },
-  {
-    id: 11,
-    plataforma: "visual_studio",
-    categoria: "Depuración (Debug)",
-    titulo: "Comenzar depuración",
-    teclas: ["F5"]
-  },
-  {
-    id: 12,
-    plataforma: "visual_studio",
-    categoria: "Compilación (Build)",
-    titulo: "Compilar solución",
-    teclas: ["Ctrl", "Shift", "B"]
-  },
-  {
-    id: 13,
-    plataforma: "visual_studio",
-    categoria: "Editar / Código",
-    titulo: "Buscar en archivos",
-    teclas: ["Ctrl", "Shift", "F"]
-  },
-  {
-    id: 14,
-    plataforma: "visual_studio",
-    categoria: "Editar / Código",
-    titulo: "Ir a la definición del símbolo",
-    teclas: ["F12"]
-  },
-  {
-    id: 15,
-    plataforma: "visual_studio",
-    categoria: "Sistema y navegación",
-    titulo: "Abrir el Explorador de soluciones",
-    teclas: ["Ctrl", "Alt", "L"]
-  },
-  {
-    id: 16,
-    plataforma: "visual_studio",
-    categoria: "Sistema y navegación",
-    titulo: "Crear un nuevo proyecto",
-    teclas: ["Ctrl", "Shift", "N"]
-  }
+    {
+        id: 1,
+        plataforma: "windows_10",
+        categoria: "Sistema y navegación",
+        titulo: "Abrir el Explorador de archivos",
+        teclas: ["Win", "E"]
+    },
+    {
+        id: 2,
+        plataforma: "windows_10",
+        categoria: "Gestión de ventanas",
+        titulo: "Cambiar entre aplicaciones abiertas",
+        teclas: ["Alt", "Tab"]
+    },
+    {
+        id: 3,
+        plataforma: "windows_10",
+        categoria: "Capturas y multimedia",
+        titulo: "Realizar captura de pantalla parcial",
+        teclas: ["Win", "Shift", "S"]
+    },
+    {
+        id: 4,
+        plataforma: "windows_10",
+        categoria: "Sistema y navegación",
+        titulo: "Bloquear el equipo",
+        teclas: ["Win", "L"]
+    },
+    {
+        id: 5,
+        plataforma: "windows_10",
+        categoria: "Sistema y navegación",
+        titulo: "Abrir la aplicación Configuración",
+        teclas: ["Win", "I"]
+    },
+    {
+        id: 6,
+        plataforma: "windows_10",
+        categoria: "Gestión de ventanas",
+        titulo: "Mostrar y ocultar el escritorio",
+        teclas: ["Win", "D"]
+    },
+    {
+        id: 7,
+        plataforma: "windows_10",
+        categoria: "Sistema y navegación",
+        titulo: "Abrir el Administrador de tareas",
+        teclas: ["Ctrl", "Shift", "Esc"]
+    },
+    {
+        id: 8,
+        plataforma: "windows_10",
+        categoria: "Gestión de ventanas",
+        titulo: "Crear una carpeta nueva en el Explorador",
+        teclas: ["Ctrl", "Shift", "N"]
+    },
+    {
+        id: 9,
+        plataforma: "visual_studio",
+        categoria: "Editar / Código",
+        titulo: "Comentar la selección de código",
+        teclas: ["Ctrl", "K", "Ctrl", "C"]
+    },
+    {
+        id: 10,
+        plataforma: "visual_studio",
+        categoria: "Editar / Código",
+        titulo: "Dar formato al documento",
+        teclas: ["Ctrl", "K", "Ctrl", "D"]
+    },
+    {
+        id: 11,
+        plataforma: "visual_studio",
+        categoria: "Depuración (Debug)",
+        titulo: "Comenzar depuración",
+        teclas: ["F5"]
+    },
+    {
+        id: 12,
+        plataforma: "visual_studio",
+        categoria: "Compilación (Build)",
+        titulo: "Compilar solución",
+        teclas: ["Ctrl", "Shift", "B"]
+    },
+    {
+        id: 13,
+        plataforma: "visual_studio",
+        categoria: "Editar / Código",
+        titulo: "Buscar en archivos",
+        teclas: ["Ctrl", "Shift", "F"]
+    },
+    {
+        id: 14,
+        plataforma: "visual_studio",
+        categoria: "Editar / Código",
+        titulo: "Ir a la definición del símbolo",
+        teclas: ["F12"]
+    },
+    {
+        id: 15,
+        plataforma: "visual_studio",
+        categoria: "Sistema y navegación",
+        titulo: "Abrir el Explorador de soluciones",
+        teclas: ["Ctrl", "Alt", "L"]
+    },
+    {
+        id: 16,
+        plataforma: "visual_studio",
+        categoria: "Sistema y navegación",
+        titulo: "Crear un nuevo proyecto",
+        teclas: ["Ctrl", "Shift", "N"]
+    }
 ];
 
 const shortcutsContainer = document.getElementById('shortcuts-container');
@@ -242,4 +242,12 @@ let estado = {
 
 function renderShortcuts(lista) {
     shortcutsContainer.innerHTML = '';
+    if (lista.lenght === 0) {
+        shortcutsContainer.innerHTML =
+            <div style="text-align: center; color: #64748b; padding: 2.5rem 1rem;">
+                <p style="font-size: 1.1rem; font-weight: 600;">No se encontraron atajos 🔍</p>
+            </div>;
+            return;
+    }
+    
 }
