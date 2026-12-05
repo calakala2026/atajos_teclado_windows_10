@@ -31,6 +31,40 @@ body {
     color: #94a3b8;
 }
 
+.platform-section {
+  margin-bottom: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.platform-selector {
+  display: flex;
+  background-color: #e2e8f0;
+  padding: 0.25rem;
+  border-radius: 10px;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.platform-btn {
+  flex: 1;
+  padding: 0.6rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.platform-btn.active {
+  background-color: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
 
 .main-content {
     flex: 1;
@@ -183,6 +217,12 @@ kbd {
         margin-left: auto;
         margin-right: auto;
     }
+
+    .platform-section {
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 @media (min-width: 1024px) {}
