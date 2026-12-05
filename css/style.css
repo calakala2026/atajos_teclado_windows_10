@@ -24,6 +24,12 @@ body {
     font-size: 0.875rem;
 }
 
+.main-content {
+    flex: 1;
+    padding: 1rem;
+    background-color: #f8fafc;
+}
+
 .search-section {
     margin-bottom: 1.25rem;
 }
@@ -49,10 +55,46 @@ body {
     box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
 }
 
-.main-content {
-    flex: 1;
-    padding: 1rem;
-    background-color: #f8fafc;
+.categories-section {
+    margin-bottom: 1.5rem;
+}
+
+.categories-container {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+}
+
+.categories-container::-webkit-scrollbar {
+    display: none;
+}
+
+.categories-container {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.chip {
+    white-space: nowrap;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.85rem;
+    font-family: inherit;
+    font-weight: 500;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    background-color: #ffffff;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.chip.active,
+.chip:hover {
+    background-color: #1e293b;
+    color: #ffffff;
+    border-color: #1e293b;
 }
 
 .footer {
