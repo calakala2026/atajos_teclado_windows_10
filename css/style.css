@@ -30,3 +30,15 @@ body {
     padding: 1rem;
     text-align: center;
 }
+
+@media (min-width: 768px) {
+
+}
+
+@media (min-width: 1024px) {
+
+}
+
+@media (min-width: 1440px) {
+    
+}
