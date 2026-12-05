@@ -116,9 +116,6 @@ const atajos = [
 */
 
 const atajos = [
-  // ==========================================
-  // --- WINDOWS 10 ---
-  // ==========================================
   {
     id: 1,
     plataforma: "windows_10",
@@ -175,10 +172,6 @@ const atajos = [
     titulo: "Crear una carpeta nueva en el Explorador",
     teclas: ["Ctrl", "Shift", "N"]
   },
-
-  // ==========================================
-  // --- VISUAL STUDIO ---
-  // ==========================================
   {
     id: 9,
     plataforma: "visual_studio",
@@ -236,3 +229,5 @@ const atajos = [
     teclas: ["Ctrl", "Shift", "N"]
   }
 ];
+
+const shortcutsContainer = document.getElementById('shortcuts-container');
