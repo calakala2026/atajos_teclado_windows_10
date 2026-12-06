@@ -249,5 +249,9 @@ function renderShortcuts(lista) {
             </div>;
             return;
     }
-    
+    lista.forEach(atajo => {
+        const card = document.createElement('article');
+        card.className = 'shortcut-card';
+    })
+
 }
