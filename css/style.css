@@ -11,6 +11,8 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap');
+
 .header {
     background-color: #1e293b;
     color: #ffffff;
@@ -260,6 +262,32 @@ kbd {
     margin-left: auto;
     margin-right: auto;
   }
+}
+
+.robot-popup {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    transition: opacity 0.3s ease;
+}
+
+.robot-popup.hidden {
+    display: none;
+    opacity: 0;
+}
+
+@keyframes muelleRebote {
+    0% { transform: translateX(-50%) translateY(0); }
+    30% { transform: translateX(-50%) translateY(15px) scaleY(0.8); } /* Compresión del muelle */
+    60% { transform: translateX(-50%) translateY(-120px) scaleY(1.1); } /* Salto hacia arriba */
+    80% { transform: translateX(-50%) translateY(-60px); }
+    100% { transform: translateX(-50%) translateY(0); }
+}
+
+.robot-popup.bounce {
+    animation: muelleRebote 0.8s ease-in-out;
 }
 
 @media (min-width: 1024px) {}

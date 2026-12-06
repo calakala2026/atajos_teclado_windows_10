@@ -255,3 +255,26 @@ function renderShortcuts(lista) {
     })
 
 }
+
+const asciiLogo = document.querySelector('.ascii-art');
+const robotPopup = document.getElementById('robot-easter-egg');
+const robotImg = document.getElementById('robot-img');
+
+asciiLogo.addEventListener('click', () => {
+    // 1. Mostrar la primera imagen (de pie abajo)
+    robotImg.src = 'camino/a/robot-depie.png';
+    robotPopup.classList.remove('hidden');
+
+    // 2. Esperar 2 segundos (2000 ms)
+    setTimeout(() => {
+        // Cambiar a la imagen del muelle/salto y activar la animación CSS
+        robotImg.src = 'camino/a/robot-saltando.png';
+        robotPopup.classList.add('bounce');
+
+        // 3. Opcional: Ocultar después de que termine de rebotar
+        setTimeout(() => {
+            robotPopup.classList.add('hidden');
+            robotPopup.classList.remove('bounce');
+        }, 1200);
+    }, 2000);
+});
