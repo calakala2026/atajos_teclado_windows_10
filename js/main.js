@@ -244,17 +244,30 @@ function renderShortcuts(lista) {
     shortcutsContainer.innerHTML = '';
     if (lista.lenght === 0) {
         shortcutsContainer.innerHTML =
-            <div style="text-align: center; color: #64748b; padding: 2.5rem 1rem;">
+            `<div style="text-align: center; color: #64748b; padding: 2.5rem 1rem;">
                 <p style="font-size: 1.1rem; font-weight: 600;">No se encontraron atajos 🔍</p>
-            </div>;
-            return;
+            </div>`;
+        return;
     }
     lista.forEach(atajo => {
         const card = document.createElement('article');
         card.className = 'shortcut-card';
-    })
+        const teclasHTML = atajo.teclas
+            .map(tecla => `<kbd>${tecla}</kbd>`)
+            .join('<span class="key-plus">+</span>');
+        card.innerHTML = `
+      <div class="shortcut-info">
+        <span class="category-badge">${atajo.categoria}</span>
+        <h3 class="shortcut-title">${atajo.titulo}</h3>
+      </div>
+      <div class="shortcut-keys">
+        ${teclasHTML}
+      </div>
+    `;
+        shortcutsContainer.appendChild(card);
+    });
 
-}
+};
 
 const asciiLogo = document.querySelector('.ascii-art');
 const robotPopup = document.getElementById('robot-easter-egg');
@@ -276,5 +289,39 @@ asciiLogo.addEventListener('click', () => {
             robotPopup.classList.add('hidden');
             robotPopup.classList.remove('bounce');
         }, 1200);
+    }, 2000);
+});
+
+// 1. Seleccionamos los elementos del DOM
+const asciiLogo = document.querySelector('.ascii-art');
+const robotPopup = document.getElementById('robot-easter-egg');
+const robotImg = document.getElementById('robot-img');
+
+// Variable de control para evitar que se solapen múltiples clics seguidos
+let animandoRobot = false;
+
+// 2. Escuchamos el evento de clic en el logotipo ASCII
+asciiLogo.addEventListener('click', () => {
+    // Si ya se está ejecutando la animación, ignoramos clics extra
+    if (animandoRobot) return;
+    animandoRobot = true;
+
+    // PASO A: Mostrar la primera imagen (robot de pie) abajo en la pantalla
+    robotImg.src = 'assets/robot-depie.png';
+    robotPopup.classList.remove('hidden');
+
+    // PASO B: Esperar 2 segundos (2000 milisegundos)
+    setTimeout(() => {
+        // Cambiar a la imagen del salto y activar la animación CSS de rebote
+        robotImg.src = 'assets/robot-saltando.png';
+        robotPopup.classList.add('bounce');
+
+        // PASO C: Ocultar el robot después de que termine la animación del salto (1.2 segundos más tarde)
+        setTimeout(() => {
+            robotPopup.classList.add('hidden');
+            robotPopup.classList.remove('bounce');
+            animandoRobot = false; // Liberamos el control para futuros clics
+        }, 1200);
+
     }, 2000);
 });

@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -11,7 +13,7 @@ body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&display=swap');
+
 
 .header {
     background-color: #1e293b;
@@ -288,6 +290,10 @@ kbd {
 
 .robot-popup.bounce {
     animation: muelleRebote 0.8s ease-in-out;
+}
+
+.ascii-art {
+    cursor: pointer;
 }
 
 @media (min-width: 1024px) {}
