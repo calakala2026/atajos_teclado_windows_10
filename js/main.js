@@ -292,10 +292,7 @@ asciiLogo.addEventListener('click', () => {
     }, 2000);
 });
 
-// 1. Seleccionamos los elementos del DOM
-const asciiLogo = document.querySelector('.ascii-art');
-const robotPopup = document.getElementById('robot-easter-egg');
-const robotImg = document.getElementById('robot-img');
+
 
 // Variable de control para evitar que se solapen múltiples clics seguidos
 let animandoRobot = false;
